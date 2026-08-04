@@ -2,7 +2,7 @@
 #include <ctype.h>
 #include "head5.h"
 
-/* getint: get next integer from input into *pn) */
+/* getint: get next integer from input into *pn */
 int getint(int *pn)
 {
     int c, sign;

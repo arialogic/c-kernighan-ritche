@@ -8,7 +8,7 @@ int main()
 {
     int i, n, array[SIZE];
 
-    for (n = 0; n < SIZE && getint(array+n) != EOF; n++)
+    for (n = 0; n < SIZE && getint(array+n) > 0; n++)
         ;
         
     for (i = 0; i < n; i++)
