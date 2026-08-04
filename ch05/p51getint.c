@@ -1,8 +1,6 @@
 #include <stdio.h>
 #include <ctype.h>
-
-int getch(void);
-void ungetch(int);
+#include "head5.h"
 
 /* getint: get next integer from input into *pn) */
 int getint(int *pn)

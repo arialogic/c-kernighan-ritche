@@ -1,6 +1,5 @@
 #include <stdio.h>
-
-int getint(int *);
+#include "head5.h"
 
 #define SIZE  10
 
